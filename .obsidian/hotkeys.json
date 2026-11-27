@@ -1,12 +1,4 @@
 {
-  "app:delete-file": [
-    {
-      "modifiers": [
-        "Mod"
-      ],
-      "key": "Backspace"
-    }
-  ],
   "obsidian-kanban:create-new-kanban-board": [
     {
       "modifiers": [
@@ -14,6 +6,15 @@
         "Shift"
       ],
       "key": "B"
+    }
+  ],
+  "app:delete-file": [
+    {
+      "modifiers": [
+        "Alt",
+        "Mod"
+      ],
+      "key": "Backspace"
     }
   ]
 }
