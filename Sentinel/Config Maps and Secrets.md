@@ -109,3 +109,29 @@ applying configmap always generate new pods with config values integrated from d
 
 ---
 
+### 3) Secrets
+
+Secrets are are like secret in github. They are used to store sensitive data like password
+
+The logic is that they inject the crednetial into pod at runtime in memory. Thus the credentials are only in pod memory and not stored like in volume. 
+
+It must be noted that in secrets, values in the data section are encoded in base64.  **They are not encrypted**.  They are encoded so data can be represented safely...not securely. Anyone with permission to secrets.yaml can read it or get the credentials through linux command.
+
+
+Here a sample file case:
+
+```yaml
+apiVersion: v1
+kind: Secret
+metadata:
+  name: test-secret
+  namespace: practice-ns
+type: Opaque
+stringData:
+  JWT_SECRET: "lab-jwt-key-not-real"
+  DB_PASSWORD: "lab-db-passwor
+```
+
+- Here we let kind be: Secret
+- Type: Opaque is the generic type. It stores credential without any rigid schema and give flexible. Here the values can be any alphanumeric
+
