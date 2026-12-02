@@ -16,7 +16,7 @@ Instaed we use **Config Maps and Secrets**
 - Consider ConfigMap and secrets as Github "Secrets and Variables"
 
 - ConfigMap are used for non senstivie values
-
+\
 - Secrets are well..used for sensitive values
 
 - You create a configmap.yaml and secret.yaml and write the value or constant variable you want in there.
